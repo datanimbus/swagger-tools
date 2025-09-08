@@ -30,7 +30,7 @@ var bp = require('body-parser');
 var cHelpers = require('../lib/helpers');
 var debug = require('debug')('swagger-tools:middleware:metadata');
 var mHelpers = require('./helpers');
-var multer = require('multer');
+var multer = require('../lib/busboy-multer-wrapper');
 var parseurl = require('parseurl');
 var pathToRegexp = require('path-to-regexp');
 

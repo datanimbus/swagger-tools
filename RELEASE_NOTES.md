@@ -1,5 +1,11 @@
 ## Release Notes
 
+### 0.10.5 (TBD)
+
+* Replaced `multer` dependency with `busboy` for multipart form data handling to reduce bundle size and improve performance
+* Added custom busboy wrapper (`lib/busboy-multer-wrapper.js`) that maintains full API compatibility with multer
+* Updated documentation to reference busboy instead of multer
+
 ### 0.10.4 (2018-07-20)
 
 * Fix issue where an `object` with a `length` property was incorrectly traversed _(Issue #557)_
