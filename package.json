@@ -1,6 +1,6 @@
 {
   "name": "@datanimbus/swagger-tools",
-  "version": "0.10.6",
+  "version": "0.10.7",
   "description": "Various tools for using and integrating with Swagger.",
   "main": "index.js",
   "scripts": {
@@ -27,11 +27,7 @@
     "middleware",
     "swagger"
   ],
-  "bin": {
-    "swagger-tools": "./bin/swagger-tools"
-  },
   "files": [
-    "bin",
     "index.js",
     "LICENSE",
     "lib",
@@ -79,7 +75,6 @@
     "qs": "^6.0.3",
     "serve-static": "^1.10.0",
     "spark-md5": "^3.0.0",
-    "superagent": "^3.5.2",
     "swagger-converter": "^0.1.7",
     "traverse": "^0.6.6",
     "z-schema": "^3.15.4"
